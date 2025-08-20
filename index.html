@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS PROJECT WITH HTML</title>
+    <style>
+        *{
+            padding:0;
+            margin:0;
+            box-sizing:border-box;
+        }
+     #navlist{
+        width:100%;
+        padding:15px;
+        list-style-type:none;
+        font-size:1.5rem;
+        display:flex;
+        justify-content:space-around;
+        align-items: center;
+        
+     }
+     .container{
+     width:100%;
+     height:100%;
+     overflow-x: none ;
+     background: #b700ff;
+background: linear-gradient(90deg, rgba(183, 0, 255, 1) 0%, rgba(242, 191, 191, 1) 0%, rgba(232, 214, 188, 1) 30%);
+     }
+     nav{
+        width:100%;  
+     }
+     .navContainer{
+        width:100vw;
+        background: #833AB4;
+background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+        min-height:80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    
+     }
+     #navlogo{
+        font-size:1.5rem;
+        color: azure;
+     }
+     a{
+        text-decoration: none;
+        color: azure ;
+     }
+     #navitems{
+        display:flex;
+        gap:40px;
+     }
+     .footerbox{
+        background: #833AB4;
+        background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);  
+        width:100%;
+        text-align: center;
+        min-height:40px;
+        padding:1rem;
+    }
+
+    .footerbox{
+     color:azure;
+     font-size:1.5rem;
+    }
+    .contentbox{
+    width:50% ;
+    margin:auto;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap:100px;
+    padding:3rem;
+    box-shadow:0px 0px 30px black;
+    }
+    .item{
+        display: flex;
+        justify-content:space-around;
+        align-items: center;
+    }
+    .leftbox{
+        display: flex;
+        flex-direction: column;
+        gap:20px
+    }
+    .leftbox h2{
+        font-size:2rem;
+    }
+
+    .ingradientbox{
+    font-size:1.1rem;
+    }
+
+    .receipebox{
+    font-size:1.1rem;
+    }
+
+    .rightbox img{
+       transition: all;
+       transition-duration:0.6s;
+       transition-delay:0s;
+       transition-timing-function:linear;
+    }
+
+    .rightbox img:hover{
+        transform: scale(1.1);
+    }
+    .rightbox{
+        position: relative;
+        overflow: hidden;
+        transition:all 0.3s linear 0s;
+    }
+    .rightbox .overlay{
+        position:absolute;
+        top:0;
+        left:0;
+        height:100%;
+        width:100%;
+        background-color: rgba(36, 34, 34,0.713);
+        display:flex;
+        justify-content: center;
+        align-items:center;
+        border-radius:20px;
+        opacity:0;
+        transition:all 0.3s linear 0s;
+    }
+    .rightbox .overlay span{
+        color:white;
+        font-size:1.1rem;
+
+    }
+
+    .rightbox:hover .overlay{
+        opacity:1;
+    }
+
+    .rightbox:hover{
+        transform: scale(1.1);
+    }
+    </style>
+</head>
+<body>
+ <div class="container">
+    <header>
+ <div class="navContainer">
+  <nav>
+   <ul id="navlist">
+    <li>
+    <p id="navlogo">RESTAURENT BY VAIBHAV</p>    
+    </li>
+    <li>
+     <div id="navitems">
+        <a href="#">Home</a>
+        <a href="#">Contact</a>
+        <a href="#">About</a>
+     </div>   
+    </li>
+   </ul> 
+  </nav>  
+ </div>
+</header>
+<main>
+<div class="contentbox">
+<section>
+<div class="item">
+ <div class="leftbox">
+    <div>
+  <h2>Gulab Jamun</h2>
+  <h2>Ingradients</h2>
+  <ul class="ingradientbox">
+    <li>Sugar</li>
+    <li>Bread</li>
+    <li>Oil</li>
+  </ul>
+</div>
+  <div>
+  <h2>Receipe</h2>
+  <ol class="receipebox">
+    <li>Lorem ipsum dolor sit.</li>
+    <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+    <li>Lorem ipsum dolor sit amet consectetur.</li>
+    <li>Lorem, ipsum dolor.</li>
+  </ol>
+</div>  
+ </div>
+ <div class="rightbox">
+    <img src="gulabjamun.jpg" alt="gulabjamun"/>
+    <div class="overlay">
+      <span>Click Here to Buy</span>  
+    </div>
+</div>   
+</div>   
+</section>
+<section>
+    <div class="item">
+     <div class="leftbox">
+        <div>
+      <h2>Barfi</h2>
+      <h2>Ingradients</h2>
+      <ul>
+        <li>Sugar</li>
+        <li>Bread</li>
+        <li>Oil</li>
+      </ul>
+    </div>
+      <div>
+      <h2>Receipe</h2>
+      <ol>
+        <li>Lorem ipsum dolor sit.</li>
+        <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+        <li>Lorem ipsum dolor sit amet consectetur.</li>
+        <li>Lorem, ipsum dolor.</li>
+      </ol>
+    </div>  
+     </div>
+     <div class="rightbox">
+        <img src="barfi.jpg" alt="gulabjamun"/>
+        <div class="overlay">
+            <span>Click Here to Buy</span>  
+          </div> 
+    </div>   
+    </div>   
+    </section>
+    <section>
+        <div class="item">
+         <div class="leftbox">
+            <div>
+          <h2>Barfi</h2>
+          <h2>Ingradients</h2>
+          <ul>
+            <li>Sugar</li>
+            <li>Bread</li>
+            <li>Oil</li>
+          </ul>
+        </div>
+          <div>
+          <h2>Receipe</h2>
+          <ol>
+            <li>Lorem ipsum dolor sit.</li>
+            <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+            <li>Lorem ipsum dolor sit amet consectetur.</li>
+            <li>Lorem, ipsum dolor.</li>
+          </ol>
+        </div>  
+         </div>
+         <div class="rightbox">
+            <img src="barfi.jpg" alt="gulabjamun"/>
+            <div class="overlay">
+                <span>Click Here to Buy</span>  
+              </div> 
+        </div>   
+        </div>   
+        </section>
+        <section>
+            <div class="item">
+             <div class="leftbox">
+                <div>
+              <h2>Barfi</h2>
+              <h2>Ingradients</h2>
+              <ul>
+                <li>Sugar</li>
+                <li>Bread</li>
+                <li>Oil</li>
+              </ul>
+            </div>
+              <div>
+              <h2>Receipe</h2>
+              <ol>
+                <li>Lorem ipsum dolor sit.</li>
+                <li>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</li>
+                <li>Lorem ipsum dolor sit amet consectetur.</li>
+                <li>Lorem, ipsum dolor.</li>
+              </ol>
+            </div>  
+             </div>
+             <div class="rightbox">
+                <img src="barfi.jpg" alt="gulabjamun"/>
+                <div class="overlay">
+                    <span>Click Here to Buy</span>  
+                  </div> 
+            </div>   
+            </div>   
+            </section>
+</div> 
+</main>
+<footer>
+ <div class="footerbox">
+<p id="footertext">Copyright &copy: Restaurent Vaibhav Pvt Ltd 2025 All Right Reserved</p>
+ </div>   
+</footer>
+
+ </div>   
+</body>
+</html>
